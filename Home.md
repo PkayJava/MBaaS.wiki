@@ -4,6 +4,8 @@ Welcome to the MBaaS wiki!
 * Java 8
 * Apache Tomcat 8
 * MariaDB 10.1
+* Ubuntu 15.10
+* Hyperic Sigar 1.7.0 => /usr/lib
 
 # Build & Compile Requirement
 * Java 8
@@ -15,6 +17,7 @@ Welcome to the MBaaS wiki!
 * Apache Maven 3
 * MariaDB 10.1
 * Ubuntu 15.10
+* Hyperic Sigar 1.7.0 => /usr/lib
 * Eclipse / IntelliJ
 * git
 
