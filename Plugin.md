@@ -18,3 +18,7 @@ MBaaS.Console : it provides a possibility to print message into console.
 * `MBaaS.Console.warn(format,object)`
 * `MBaaS.Console.warn(format,object1,object2)`
 * `MBaaS.Console.warn(format,objects...)`
+* `MBaaS.Console.error(message)`
+* `MBaaS.Console.error(format,object)`
+* `MBaaS.Console.error(format,object1,object2)`
+* `MBaaS.Console.error(format,objects...)`
