@@ -1,4 +1,8 @@
 Welcome to the MBaaS wiki!
+# Demo Url
+* address : http://pkayjava.ddns.net:7080
+* login : admin
+* password : admin
 
 # Server Requirement
 * Java 8
