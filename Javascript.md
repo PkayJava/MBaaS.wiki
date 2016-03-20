@@ -29,6 +29,8 @@
 
 ### MBaaS.Database
 **It provides a possibility to query any document from database.**
+* `MBaaS.Database.queryFor(queryName)`
+* `MBaaS.Database.queryFor(queryName,{name:value})`
 * `MBaaS.Database.queryForMap(sql)`
 * `MBaaS.Database.queryForMap(sql,{name:value})`
 * `MBaaS.Database.queryForList(sql)`
