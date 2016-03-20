@@ -1,5 +1,4 @@
-Javascript
-Reference
+Javascript Reference
 
 MBaaS.Console : it provides a possibility to print message into console.
 * `MBaaS.Console.log(message)`
@@ -22,3 +21,4 @@ MBaaS.Console : it provides a possibility to print message into console.
 * `MBaaS.Console.error(format,object)`
 * `MBaaS.Console.error(format,object1,object2)`
 * `MBaaS.Console.error(format,objects...)`
+
