@@ -1,5 +1,3 @@
-# Javascript Reference
-
 ### MBaaS.Console : it provides a possibility to print message into console.
 * `MBaaS.Console.log(message)`
 * `MBaaS.Console.log(format,object)`
@@ -17,8 +15,11 @@
 * `MBaaS.Console.warn(format,object)`
 * `MBaaS.Console.warn(format,object1,object2)`
 * `MBaaS.Console.warn(format,objects...)`
-* `MBaaS.Console.error(message)`
-* `MBaaS.Console.error(format,object)`
-* `MBaaS.Console.error(format,object1,object2)`
-* `MBaaS.Console.error(format,objects...)`
+### MBaaS.Database : it provides a possibility to query any document from database.
+* `MBaaS.Database.queryForMap(sql)`
+* `MBaaS.Database.queryForMap(sql,{name:value})`
+* `MBaaS.Database.queryForList(sql)`
+* `MBaaS.Database.queryForList(sql,{name:value})`
+* `MBaaS.Database.update(sql)`
+* `MBaaS.Database.update(sql,{name:value})`
 
