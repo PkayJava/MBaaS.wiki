@@ -1,5 +1,5 @@
 ### MBaaS
-**it provides some common functions that you might need to use for a various purposes**
+**It provides some common functions that you might need to use for a various purposes**
 * `MBaaS.authenticate()`
 * `MBaaS.authenticate(mobileId)`
 * `MBaaS.authenticate(username,password)`
@@ -9,7 +9,7 @@
 * `MBaaS.getCurrentUserId()`
 
 ### MBaaS.Console
-**it provides a possibility to print message into console.**
+**It provides a possibility to print message into console.**
 * `MBaaS.Console.log(message)`
 * `MBaaS.Console.log(format,object)`
 * `MBaaS.Console.log(format,object1,object2)`
@@ -28,7 +28,7 @@
 * `MBaaS.Console.warn(format,objects...)`
 
 ### MBaaS.Database
-**it provides a possibility to query any document from database.**
+**It provides a possibility to query any document from database.**
 * `MBaaS.Database.queryForMap(sql)`
 * `MBaaS.Database.queryForMap(sql,{name:value})`
 * `MBaaS.Database.queryForList(sql)`
@@ -36,3 +36,5 @@
 * `MBaaS.Database.update(sql)`
 * `MBaaS.Database.update(sql,{name:value})`
 
+### MBaaS.Permission
+**It provides a possibility to check whether you should allow current user to access your script, particular document, collection, file, asset**
