@@ -1,5 +1,5 @@
 ### MBaaS
-**it provide some commons function that you might need to use for a various purpose**
+**it provides some common functions that you might need to use for a various purposes**
 * `MBaaS.authenticate()`
 * `MBaaS.authenticate(mobileId)`
 * `MBaaS.authenticate(username,password)`
