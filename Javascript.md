@@ -15,6 +15,7 @@
 * `MBaaS.Console.warn(format,object)`
 * `MBaaS.Console.warn(format,object1,object2)`
 * `MBaaS.Console.warn(format,objects...)`
+
 ### MBaaS.Database : it provides a possibility to query any document from database.
 * `MBaaS.Database.queryForMap(sql)`
 * `MBaaS.Database.queryForMap(sql,{name:value})`
