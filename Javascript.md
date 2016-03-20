@@ -1,3 +1,13 @@
+### MBaaS
+**it provide some commons function that you might need to use for a various purpose**
+* `MBaaS.authenticate()`
+* `MBaaS.authenticate(mobileId)`
+* `MBaaS.authenticate(username,password)`
+* `MBaaS.isAuthenticate()`
+* `MBaaS.sudo()`
+* `MBaaS.isSudo()`
+* `MBaaS.getCurrentUserId()`
+
 ### MBaaS.Console
 **it provides a possibility to print message into console.**
 * `MBaaS.Console.log(message)`
