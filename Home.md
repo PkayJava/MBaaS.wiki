@@ -1,6 +1,6 @@
 Welcome to the MBaaS wiki!
 # Demo Url
-* address : http://pkayjava.ddns.net:7080
+* address : http://pkayjava.ddns.net:9080/mbaas-server
 * login : admin
 * password : admin
 
