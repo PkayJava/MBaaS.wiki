@@ -39,3 +39,5 @@ Welcome to the MBaaS wiki!
 :/>cp mbaas-server/mbaas.properties.xml ~/.xml
 
 :/>mvn clean install -DskipTests
+
+:/>mvn jetty:run -DskipTests
