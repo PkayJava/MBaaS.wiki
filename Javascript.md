@@ -2,7 +2,7 @@
 **It provides some common functions that you might need to use for a various purposes**
 * `MBaaS.authenticate()`
 * `MBaaS.authenticate(mobileId)`
-* `MBaaS.authenticate(username,password)`
+* `MBaaS.authenticate(username, password)`
 * `MBaaS.isAuthenticate()`
 * `MBaaS.sudo()`
 * `MBaaS.isSudo()`
@@ -11,32 +11,40 @@
 ### MBaaS.Console
 **It provides a possibility to print message into console.**
 * `MBaaS.Console.log(message)`
-* `MBaaS.Console.log(format,object)`
-* `MBaaS.Console.log(format,object1,object2)`
-* `MBaaS.Console.log(format,objects...)`
+* `MBaaS.Console.log(format, object)`
+* `MBaaS.Console.log(format, object1, object2)`
+* `MBaaS.Console.log(format, objects...)`
 * `MBaaS.Console.debug(message)`
-* `MBaaS.Console.debug(format,object)`
-* `MBaaS.Console.debug(format,object1,object2)`
-* `MBaaS.Console.debug(format,objects...)`
+* `MBaaS.Console.debug(format, object)`
+* `MBaaS.Console.debug(format, object1, object2)`
+* `MBaaS.Console.debug(format, objects...)`
 * `MBaaS.Console.trace(message)`
-* `MBaaS.Console.trace(format,object)`
-* `MBaaS.Console.trace(format,object1,object2)`
-* `MBaaS.Console.trace(format,objects...)`
+* `MBaaS.Console.trace(format, object)`
+* `MBaaS.Console.trace(format, object1, object2)`
+* `MBaaS.Console.trace(format, objects...)`
 * `MBaaS.Console.warn(message)`
-* `MBaaS.Console.warn(format,object)`
-* `MBaaS.Console.warn(format,object1,object2)`
-* `MBaaS.Console.warn(format,objects...)`
+* `MBaaS.Console.warn(format, object)`
+* `MBaaS.Console.warn(format, object1, object2)`
+* `MBaaS.Console.warn(format, objects...)`
 
 ### MBaaS.Database
 **It provides a possibility to query any document from database.**
 * `MBaaS.Database.queryFor(queryName)`
-* `MBaaS.Database.queryFor(queryName,{name:value})`
+* `MBaaS.Database.queryFor(queryName, {name:value})`
 * `MBaaS.Database.queryForMap(sql)`
-* `MBaaS.Database.queryForMap(sql,{name:value})`
+* `MBaaS.Database.queryForMap(sql, {name:value})`
 * `MBaaS.Database.queryForList(sql)`
-* `MBaaS.Database.queryForList(sql,{name:value})`
+* `MBaaS.Database.queryForList(sql, {name:value})`
 * `MBaaS.Database.update(sql)`
-* `MBaaS.Database.update(sql,{name:value})`
+* `MBaaS.Database.update(sql, {name:value})`
 
 ### MBaaS.Permission
-**It provides a possibility to check whether you should allow current user to access your script, particular document, collection, file, asset**
+**It provides a possibility to verify permission**
+* `MBaaS.Permission.isAdministratorUser()`
+* `MBaaS.Permission.isBackOfficeUser()`
+* `MBaaS.Permission.isRegisteredUser()`
+* `MBaaS.Permission.isCollectionOwn(collectionName)`
+* `MBaaS.Permission.isDocumentOwner(collectionName, documentId)`
+* `MBaaS.Permission.hasRole(roleName)`
+* `MBaaS.Permission.hasCollectionPermission(collectionId, permission)`
+* `MBaaS.Permission.hasDocumentPermission(collectionId, documentId, permission)`
