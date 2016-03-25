@@ -31,8 +31,8 @@
 **It provides a possibility to query any document from database.**
 * `MBaaS.Database.uuid()`
 * `MBaaS.Database.insert(collectionName, {attribute:value,attribute:value})`
-* `MBaaS.Database.insert(ownerUserId, collectionName, {attribute:value,attribute:value})`
-* `MBaaS.Database.modify(collectionName, documentId, {attribute:value,attribute:value})`
+* `MBaaS.Database.insert(ownerUserId, collectionName, {attribute:value})`
+* `MBaaS.Database.modify(collectionName, documentId, {attribute:value})`
 * `MBaaS.Database.queryFor(queryName)`
 * `MBaaS.Database.queryFor(queryName, {name:value})`
 * `MBaaS.Database.queryForMap(sql)`
