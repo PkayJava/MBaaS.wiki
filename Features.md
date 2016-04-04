@@ -4,6 +4,7 @@
 * Localization
 * Security
 * Collection & Document
-* Nashorn Script Extension
+* Nashorn/Javascript Script Extension
 * Custom Query Extension
 * OAuth2
+* One Time Password
