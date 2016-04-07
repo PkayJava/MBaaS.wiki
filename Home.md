@@ -40,4 +40,8 @@ Welcome to the MBaaS wiki!
 
 :/>mvn clean install -DskipTests
 
+//run with jetty server with unit testing
 :/>mvn jetty:run -DskipTests
+
+// run with tomcat server with unit testing
+:/>mvn tomcat7:run -DskipTests
