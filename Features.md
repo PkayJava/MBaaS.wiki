@@ -1,7 +1,6 @@
 * User
-* File
 * Role
-* Asset
+* File & Asset
 * Localization
 * Security
 * Collection & Document
