@@ -2,7 +2,6 @@
 * Role
 * File & Asset
 * Localization
-* Security
 * Collection & Document
 * Javascript
 * Query
