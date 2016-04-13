@@ -13,12 +13,12 @@ Welcome to the MBaaS wiki!
 
 # Build & Compile Requirement
 * Java 8
-* Apache Maven 3
+* Gradle 2
 * MariaDB 10.1
 
 # Development Requirement
 * Java 8
-* Apache Maven 3
+* Gradle 2
 * MariaDB 10.1
 * Ubuntu 15.10
 * Hyperic Sigar 1.7.0 => /usr/lib
@@ -34,14 +34,6 @@ Welcome to the MBaaS wiki!
 
 :/>cd ~/MBaaB
 
-:/>cp mbaas-jooq/mbaas-jooq.properties ~/.xml
-
 :/>cp mbaas-server/mbaas.properties.xml ~/.xml
 
-:/>mvn clean install -DskipTests
-
-//run with jetty server with unit testing
-:/>mvn jetty:run -DskipTests
-
-// run with tomcat server with unit testing
-:/>mvn tomcat7:run -DskipTests
+:/>gradle run
