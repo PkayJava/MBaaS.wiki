@@ -34,8 +34,8 @@
 * `MBaaS.Database.insert(ownerUserId, collectionName, {attribute:value})`
 * `MBaaS.Database.modify(collectionName, documentId, {attribute:value})`
 * `MBaaS.Database.delete(collectionName, documentId)`
-* `MBaaS.Database.queryFor(queryName)`
-* `MBaaS.Database.queryFor(queryName, {name:value})`
+* `MBaaS.Database.executeQuery(queryName)`
+* `MBaaS.Database.executeQuery(queryName, {name:value})`
 * `MBaaS.Database.queryForMap(sql)`
 * `MBaaS.Database.queryForMap(sql, {name:value})`
 * `MBaaS.Database.queryForList(sql)`
