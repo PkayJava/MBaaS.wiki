@@ -15,8 +15,10 @@
 * `MBaaS.Identity.getSDKVersion()`
 
 ### DSL
+** It is Jooq DSL
 
 ### Tables
+** It is Your Jooq Tables
 
 ### MBaaS.Console
 **It provides a possibility to print message into console.**
@@ -52,6 +54,9 @@
 * `MBaaS.Database.queryForList(sql, {name:value})`
 * `MBaaS.Database.update(sql)`
 * `MBaaS.Database.update(sql, {name:value})`
+
+### MBaaS.Database.Context
+** It is DSLContext, where you can use to manipulate your database
 
 ### MBaaS.Permission
 **It provides a possibility to verify permission**
