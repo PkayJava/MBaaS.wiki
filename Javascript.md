@@ -1,12 +1,18 @@
 ### MBaaS
 **It provides some common functions that you might need to use for a various purposes**
-* `MBaaS.authenticate()`
-* `MBaaS.authenticate(mobileId)`
-* `MBaaS.authenticate(username, password)`
-* `MBaaS.isAuthenticate()`
-* `MBaaS.sudo()`
-* `MBaaS.isSudo()`
-* `MBaaS.getCurrentUserId()`
+* `MBaaS.proptLogin()`
+
+### MBaaS.Identity
+* `MBaaS.Identity.getUserId()`
+* `MBaaS.Identity.getApplicationId()`
+* `MBaaS.Identity.getClientId()`
+* `MBaaS.Identity.getClientSecret()`
+* `MBaaS.Identity.getMobileId()`
+* `MBaaS.Identity.getAccessToken()`
+* `MBaaS.Identity.getRemoteIp()`
+* `MBaaS.Identity.getUserAgent()`
+* `MBaaS.Identity.getAppVersion()`
+* `MBaaS.Identity.getSDKVersion()`
 
 ### MBaaS.Console
 **It provides a possibility to print message into console.**
