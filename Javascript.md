@@ -55,7 +55,7 @@
 * `MBaaS.Database.update(sql)`
 * `MBaaS.Database.update(sql, {name:value})`
 
-### MBaaS.Database.Context
+### Context
 ** It is DSLContext, where you can use to manipulate your database
 
 ### MBaaS.Permission
