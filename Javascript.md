@@ -46,12 +46,28 @@
 * `MBaaS.Database.insert(ownerUserId, collectionName, {attribute:value})`
 * `MBaaS.Database.modify(collectionName, documentId, {attribute:value})`
 * `MBaaS.Database.delete(collectionName, documentId)`
+
 * `MBaaS.Database.executeQuery(queryName)`
 * `MBaaS.Database.executeQuery(queryName, {name:value})`
+
+* `MBaaS.Database.queryForBoolean(sql)`
+* `MBaaS.Database.queryForBoolean(sql, {name:value})`
+* `MBaaS.Database.queryForInteger(sql)`
+* `MBaaS.Database.queryForInteger(sql, {name:value})`
+* `MBaaS.Database.queryForDouble(sql)`
+* `MBaaS.Database.queryForDouble(sql, {name:value})`
+* `MBaaS.Database.queryForString(sql)`
+* `MBaaS.Database.queryForString(sql, {name:value})`
+* `MBaaS.Database.queryForCharacter(sql)`
+* `MBaaS.Database.queryForCharacter(sql, {name:value})`
+* `MBaaS.Database.queryForDate(sql)`
+* `MBaaS.Database.queryForDate(sql, {name:value})`
 * `MBaaS.Database.queryForMap(sql)`
 * `MBaaS.Database.queryForMap(sql, {name:value})`
+
 * `MBaaS.Database.queryForList(sql)`
 * `MBaaS.Database.queryForList(sql, {name:value})`
+
 * `MBaaS.Database.update(sql)`
 * `MBaaS.Database.update(sql, {name:value})`
 
