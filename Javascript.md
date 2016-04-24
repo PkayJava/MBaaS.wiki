@@ -22,10 +22,10 @@
 
 ### MBaaS.Console
 **It provides a possibility to print message into console.**
-* `MBaaS.Console.log(message)`
-* `MBaaS.Console.log(format, object)`
-* `MBaaS.Console.log(format, object1, object2)`
-* `MBaaS.Console.log(format, objects...)`
+* `MBaaS.Console.info(message)`
+* `MBaaS.Console.info(format, object)`
+* `MBaaS.Console.info(format, object1, object2)`
+* `MBaaS.Console.info(format, objects...)`
 * `MBaaS.Console.debug(message)`
 * `MBaaS.Console.debug(format, object)`
 * `MBaaS.Console.debug(format, object1, object2)`
