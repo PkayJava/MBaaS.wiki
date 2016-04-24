@@ -1,6 +1,6 @@
 ### MBaaS
 **It provides some common functions that you might need to use for a various purposes**
-* `MBaaS.proptLogin()`
+* `MBaaS.promptLogin()`
 
 ### MBaaS.Identity
 * `MBaaS.Identity.getUserId()`
