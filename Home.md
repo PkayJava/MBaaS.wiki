@@ -10,6 +10,7 @@ Welcome to the MBaaS wiki!
 * MariaDB 10.1 & MySQL 5.6
 * Ubuntu 15.10
 * Hyperic Sigar 1.7.0 => /usr/lib
+* :/>sudo apt-get install sysstat
 
 # Build & Compile Requirement
 * Java 8
@@ -24,6 +25,7 @@ Welcome to the MBaaS wiki!
 * Hyperic Sigar 1.7.0 => /usr/lib
 * Eclipse / IntelliJ
 * git
+* :/>sudo apt-get install sysstat
 
 # Compile & Build
 :/>cd ~
