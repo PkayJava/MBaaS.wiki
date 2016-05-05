@@ -1,5 +1,6 @@
 Welcome to the MBaaS wiki!
-# Demo Url ( Does not working, Internet is cut off)
+# Demo Url
+* Does not working, Internet is cut off
 * address : http://pkayjava.ddns.net:9080/mbaas-server
 * login : admin
 * password : admin
