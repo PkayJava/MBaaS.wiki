@@ -8,20 +8,20 @@ Welcome to the MBaaS wiki!
 # Server Requirement
 * Java 8
 * Apache Tomcat 8
-* MariaDB 10.1 & MySQL 5.6
-* Ubuntu 15.10
+* MariaDB 10.1 or MySQL 5.6
+* Ubuntu 16.04
 * Hyperic Sigar 1.6.4 => /usr/lib
 
 # Build & Compile Requirement
 * Java 8
 * Gradle 2
-* MariaDB 10.1 & MySQL 5.6
+* MariaDB 10.1 or MySQL 5.6
 
 # Development Requirement
 * Java 8
 * Gradle 2
-* MariaDB 10.1 & MySQL 5.6
-* Ubuntu 15.10
+* MariaDB 10.1 or MySQL 5.6
+* Ubuntu 16.04
 * Hyperic Sigar 1.6.4 => /usr/lib
 * Eclipse / IntelliJ
 * git
@@ -37,4 +37,4 @@ Welcome to the MBaaS wiki!
 
 :/>cp mbaas-server/mbaas.properties.xml ~/.xml
 
-:/>gradle run
+:/>build.sh
