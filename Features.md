@@ -12,3 +12,4 @@
 * Two Factors Authentication (EMAIL)
 * Push Notification (EMAIL)
 * [MBaaS-Android-SDK](https://github.com/PkayJava/MBaaS-Android-SDK)
+* Chat
