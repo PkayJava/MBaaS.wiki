@@ -13,7 +13,7 @@
 	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
 	}
 
-*HTML Markup*
+**HTML Markup**
 
 	<!DOCTYPE html>
 	<html xmlns:wicket="http://wicket.apache.org">
