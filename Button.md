@@ -16,3 +16,19 @@
 	*/
 	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
 	}
+
+**Markup HTML**
+
+	<!DOCTYPE html>
+	<html xmlns:wicket="http://wicket.apache.org">
+	<head>
+	  <meta charset="utf-8"/>
+	</head>
+	<body>
+	<wicket:extend>
+	  <form wicket:id="form">
+	    <button type="submit" wicket:id="button">Ok</button>
+	  </form>
+	</wicket:extend>
+	</body>
+	</html>
