@@ -12,6 +12,7 @@
 	*/
 	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
 	}
+
 *HTML Markup*
 
 	<!DOCTYPE html>
