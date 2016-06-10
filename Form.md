@@ -1,4 +1,5 @@
 **Javascript**
+
 	/*
 	Page onInitialize
 	*/
@@ -12,6 +13,7 @@
 	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
 	}
 *HTML Markup*
+
 	<!DOCTYPE html>
 	<html xmlns:wicket="http://wicket.apache.org">
 	<head>
