@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var hiddenField = factory.createHiddenField(form, "hiddenField", factory.createPropertyModel(userModel,"hiddenField"));
+	  var emailTextField = factory.createEmailTextField(form, "emailTextField", factory.createPropertyModel(userModel,"emailTextField"));
 	}
 
 	/*
@@ -24,7 +24,7 @@
 	<body>
 	<wicket:extend>
 	  <form wicket:id="form">
-	    <input type="hidden" wicket:id="hiddenField"/>
+	    <input type="email" wicket:id="emailTextField"/>
 	  </form>
 	</wicket:extend>
 	</body>
