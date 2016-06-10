@@ -4,7 +4,7 @@
 1. [ColorTextField](https://github.com/PkayJava/MBaaS/wiki/ColorTextField)
 1. [DateTextField](https://github.com/PkayJava/MBaaS/wiki/DateTextField)
 1. [DropDownChoice](https://github.com/PkayJava/MBaaS/wiki/DropDownChoice)
-1. EmailTextField
+1. [EmailTextField](https://github.com/PkayJava/MBaaS/wiki/EmailTextField)
 1. [Form](https://github.com/PkayJava/MBaaS/wiki/Form)
 1. HiddenField
 1. ListChoice
