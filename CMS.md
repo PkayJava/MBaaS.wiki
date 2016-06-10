@@ -6,7 +6,7 @@
 1. [DropDownChoice](https://github.com/PkayJava/MBaaS/wiki/DropDownChoice)
 1. [EmailTextField](https://github.com/PkayJava/MBaaS/wiki/EmailTextField)
 1. [Form](https://github.com/PkayJava/MBaaS/wiki/Form)
-1. HiddenField
+1. [HiddenField](https://github.com/PkayJava/MBaaS/wiki/EmailTextField)
 1. ListChoice
 1. ListMultipleChoice
 1. NumberTextField
