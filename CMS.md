@@ -9,7 +9,7 @@
 1. [HiddenField](https://github.com/PkayJava/MBaaS/wiki/HiddenField)
 1. [ListChoice](https://github.com/PkayJava/MBaaS/wiki/ListChoice)
 1. [ListMultipleChoice](https://github.com/PkayJava/MBaaS/wiki/ListMultipleChoice)
-1. NumberTextField
+1. [NumberTextField](https://github.com/PkayJava/MBaaS/wiki/NumberTextField)
 1. PasswordTextField
 1. RadioChoice
 1. RangeTextField
