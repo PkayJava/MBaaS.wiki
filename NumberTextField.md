@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var numberTextField = factory.createNumberTextField(form, "numberTextField", factory.createPropertyModel(userModel,"numberTextField"), Float.class);
+	  var numberTextField = factory.createNumberTextField(form, "numberTextField", Float.class);
 	}
 
 	/*
