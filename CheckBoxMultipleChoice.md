@@ -19,7 +19,7 @@
 	  choices.add(optionA);
 	  choices.add(optionB)
   
-	  var checkBoxMultipleChoice = factory.createCheckBoxMultipleChoice(form, "checkBoxMultipleChoice", factory.createPropertyModel(userModel,"checkBoxMultipleChoice"), factory.createListModel(choices), renderer);
+	  var checkbox = factory.createCheckBoxMultipleChoice(form, "checkbox", factory.createListModel(choices), renderer);
 	}
 	
 	/*
@@ -38,7 +38,7 @@
 	<body>
 	<wicket:extend>
 	  <form wicket:id="form">
-	    <span wicket:id="checkBoxMultipleChoice"></span>
+	    <span wicket:id="checkbox"></span>
 	  </form>
 	</wicket:extend>
 	</body>
