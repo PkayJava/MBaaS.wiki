@@ -14,7 +14,7 @@
 1. [RadioChoice](https://github.com/PkayJava/MBaaS/wiki/RadioChoice)
 1. [RangeTextField](https://github.com/PkayJava/MBaaS/wiki/RangeTextField)
 1. [RequiredTextField](https://github.com/PkayJava/MBaaS/wiki/RequiredTextField)
-1. Select2MultipleChoice
+1. [Select2MultipleChoice](https://github.com/PkayJava/MBaaS/wiki/Select2MultipleChoice)
 1. Select2SingleChoice
 1. TextField
 1. TimeTextField
