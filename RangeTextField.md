@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var rangeTextField = factory.createRangeTextField(form, "rangeTextField", factory.createPropertyModel(userModel,"rangeTextField"), Float.class);
+	  var rangeTextField = factory.createRangeTextField(form, "rangeTextField", Float.class);
 	}
 
 	/*
