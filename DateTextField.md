@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var dateTextField = factory.createDateTextField(form, "dateTextField", factory.createPropertyModel(userModel, "dateTextField"));
+	  var dateTextField = factory.createDateTextField(form, "dateTextField");
 	}
 	
 	/*
