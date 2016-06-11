@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var colorTextField = factory.createColorTextField(form, "colorTextField", factory.createPropertyModel(userModel,"colorTextField"));
+	  var colorTextField = factory.createColorTextField(form, "colorTextField");
 	}
 	
 	/*
