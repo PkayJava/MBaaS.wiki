@@ -19,7 +19,7 @@
 	  choices.add(optionA);
 	  choices.add(optionB)
   
-	  var radioChoice = factory.createRadioChoice(form, "radioChoice", factory.createPropertyModel(userModel,"radioChoice"), factory.createListModel(choices), renderer);
+	  var radioChoice = factory.createRadioChoice(form, "radioChoice", factory.createListModel(choices), renderer);
 	}
 	
 	/*
