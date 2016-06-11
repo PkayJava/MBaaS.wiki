@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var requiredTextField = factory.createRequiredTextField(form, "requiredTextField", factory.createPropertyModel(userModel,"requiredTextField"), String.class);
+	  var requiredTextField = factory.createRequiredTextField(form, "requiredTextField", String.class);
 	}
 
 	/*
