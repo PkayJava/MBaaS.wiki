@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var emailTextField = factory.createEmailTextField(form, "emailTextField", factory.createPropertyModel(userModel,"emailTextField"));
+	  var emailTextField = factory.createEmailTextField(form, "emailTextField");
 	}
 
 	/*
