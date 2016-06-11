@@ -19,7 +19,7 @@
 	  choices.add(optionA);
 	  choices.add(optionB)
   
-	  var dropDownChoice = factory.createDropDownChoice(form, "dropDownChoice", factory.createPropertyModel(userModel,"dropDownChoice"), factory.createListModel(choices), renderer);
+	  var dropDownChoice = factory.createDropDownChoice(form, "dropDownChoice", factory.createListModel(choices), renderer);
 	}
 
 	/*
