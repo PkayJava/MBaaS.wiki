@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var passwordTextField = factory.createPasswordTextField(form, "passwordTextField", factory.createPropertyModel(userModel,"passwordTextField"));
+	  var passwordTextField = factory.createPasswordTextField(form, "passwordTextField");
 	}
 
 	/*
