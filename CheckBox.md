@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var checkBox = factory.createCheckBox(form,"checkBox",factory.createPropertyModel(userModel,"checkBox"));
+	  var checkBox = factory.createCheckBox(form,"checkBox");
 	}
 
 	/*
