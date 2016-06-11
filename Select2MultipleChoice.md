@@ -23,8 +23,8 @@
 	  return false;
 	}
 
-	function select2__to_choice(jdbcTemplate, id) {
-	  return jdbcTemplate.queryForMap("select * from " + Jdbc.MENU + " WHERE " + Jdbc.Menu.MENU_ID + " = ?",id);
+	function select2__to_choices(jdbcTemplate, ids) {
+	  return jdbcTemplate.queryForList("select * from " + Jdbc.MENU + " WHERE " + Jdbc.Menu.MENU_ID + " in (?)",ids);
 	}
 
 	/*
