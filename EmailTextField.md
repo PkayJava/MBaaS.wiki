@@ -24,7 +24,7 @@
 	<body>
 	<wicket:extend>
 	  <form wicket:id="form">
-	    <input type="email" wicket:id="emailTextField"/>
+	    <input type="text" wicket:id="emailTextField"/>
 	  </form>
 	</wicket:extend>
 	</body>
