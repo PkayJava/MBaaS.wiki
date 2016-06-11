@@ -19,7 +19,7 @@
 	  choices.add(optionA);
 	  choices.add(optionB)
   
-	  var listChoice = factory.createListChoice(form, "listChoice", factory.createPropertyModel(userModel,"listChoice"), factory.createListModel(choices), renderer, 2);
+	  var listChoice = factory.createListChoice(form, "listChoice", factory.createListModel(choices), renderer, 2);
 	}
 	
 	/*
