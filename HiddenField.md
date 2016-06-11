@@ -5,7 +5,7 @@
 	*/
 	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
-	  var hiddenField = factory.createHiddenField(form, "hiddenField", factory.createPropertyModel(userModel,"hiddenField"));
+	  var hiddenField = factory.createHiddenField(form, "hiddenField");
 	}
 
 	/*
