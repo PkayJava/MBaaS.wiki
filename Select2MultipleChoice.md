@@ -3,7 +3,7 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
 	  var renderer = factory.createChoiceRenderer(Jdbc.Menu.MENU_ID,Jdbc.Menu.TITLE);
 	  var select2 = factory.createSelect2MultipleChoice(form, "select2", renderer)
@@ -30,7 +30,7 @@
 	/*
 	Page onBeforeRender
 	*/
-	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
+	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, userModel) {
 	}
 
 **Markup HTML**
