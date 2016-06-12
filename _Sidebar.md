@@ -26,3 +26,4 @@
  1. [UrlTextField](https://github.com/PkayJava/MBaaS/wiki/UrlTextField)
  1. [Table](https://github.com/PkayJava/MBaaS/wiki/Table)
  1. [Label](https://github.com/PkayJava/MBaaS/wiki/Label)
+ 1. [FileUpload](https://github.com/PkayJava/MBaaS/wiki/FileUpload)
