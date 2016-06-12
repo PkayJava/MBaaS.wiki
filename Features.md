@@ -13,4 +13,4 @@
 * Push Notification (EMAIL)
 * [MBaaS-Android-SDK](https://github.com/PkayJava/MBaaS-Android-SDK)
 * Chat
-* [CMS](https://github.com/PkayJava/MBaaS/wiki/CMS)
+* CMS Page
