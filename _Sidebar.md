@@ -1,4 +1,4 @@
-1. [CMS](https://github.com/PkayJava/MBaaS/wiki/CMS)
+1. Page
  1. [Button](https://github.com/PkayJava/MBaaS/wiki/Button)
  1. [CheckBox](https://github.com/PkayJava/MBaaS/wiki/CheckBox)
  1. [CheckBoxMultipleChoice](https://github.com/PkayJava/MBaaS/wiki/CheckBoxMultipleChoice)
