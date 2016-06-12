@@ -3,7 +3,7 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
 	  var renderer = factory.createChoiceRenderer("id","text");
 	  
@@ -25,7 +25,7 @@
 	/*
 	Page onBeforeRender
 	*/
-	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
+	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, userModel) {
 	}
 
 **Markup HTML**
