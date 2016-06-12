@@ -3,7 +3,7 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) { 
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) { 
   
 	  var tableColumns = factory.createMap();
 	  tableColumns.put("pageId", String.class);
@@ -25,7 +25,7 @@
 	/*
 	Page onBeforeRender
 	*/
-	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
+	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, userModel) {
 	}
 
 **Markup HTML**
