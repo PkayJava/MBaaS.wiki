@@ -3,7 +3,7 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, jdbcTemplate, factory, userModel) {
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) {
 	  var form = factory.createForm("form");
 	  var requiredTextField = factory.createRequiredTextField(form, "requiredTextField", String.class);
 	}
@@ -11,7 +11,7 @@
 	/*
 	Page onBeforeRender
 	*/
-	function onBeforeRender(requestCycle, jdbcTemplate, factory, userModel) {
+	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, userModel) {
 	}
 
 **Markup HTML**
