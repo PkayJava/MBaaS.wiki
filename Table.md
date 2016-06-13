@@ -4,18 +4,26 @@
 	Page onInitialize
 	*/
 	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) { 
-  
-	  var tableColumns = factory.createMap();
-	  tableColumns.put("pageId", String.class);
-	  tableColumns.put("title", String.class);
-	  tableColumns.put("description", String.class);
-  
-	  var queryColumns = factory.createMap();
-	  queryColumns.put("pageId", "page.page_id");
-	  queryColumns.put("title", "page.title");
-	  queryColumns.put("description", "page.description");
-  
-	  var filterForm = factory.createTable("filterForm", tableColumns, queryColumns, 10);
+	
+	  var columns = [
+	    {
+	      "tableColumn":"pageId",
+	      "queryColumn":"page.page_id",
+	      "classColumn":String.class
+	    },
+	    {
+	      "tableColumn":"title",
+	      "queryColumn":"page.title",
+	      "classColumn":String.class
+	    },
+	    {
+	      "tableColumn":"description",
+	      "queryColumn":"page.description",
+	      "classColumn":String.class
+	    }
+	  ];
+
+	  var filterForm = factory.createTable("filterForm", columns, 10);
 	}
 
 	function filterForm__from(jdbcTemplate){
