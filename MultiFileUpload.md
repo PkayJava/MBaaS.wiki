@@ -3,14 +3,14 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) {
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, pageModel) {
 	  var form = factory.createForm("form");
 	  var file = factory.createMultiFileUpload(form,"file");
 	  var image = factory.createImage(form,"image");
 	  var okay = factory.createButton(form,"okay");
 	}
 
-	function okay__on_submit(requestCycle, disk, jdbcTemplate, button, userModel) {
+	function okay__on_submit(requestCycle, disk, jdbcTemplate, button, pageModel) {
 	}
 
 	/*
