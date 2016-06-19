@@ -3,7 +3,7 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) {
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, pageModel) {
 	  userModel.put("label", new Date());
 	  var label = factory.createLabel("label");
 	}
@@ -11,7 +11,7 @@
 	/*
 	Page onBeforeRender
 	*/
-	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, userModel) {
+	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, pageModel) {
 	}
 
 **Markup HTML**
