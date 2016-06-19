@@ -3,7 +3,7 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) {
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, pageModel) {
 	  var form = factory.createForm("form");
 	  var urlTextField = factory.createUrlTextField(form,"urlTextField");
 	}
@@ -11,7 +11,7 @@
 	/*
 	Page onBeforeRender
 	*/
-	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, userModel) {
+	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, pageModel) {
 	}
 
 **Markup HTML**
