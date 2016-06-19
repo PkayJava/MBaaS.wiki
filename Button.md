@@ -3,18 +3,18 @@
 	/*
 	Page onInitialize
 	*/
-	function onInitialize(requestCycle, disk, jdbcTemplate, factory, userModel) {
+	function onInitialize(requestCycle, disk, jdbcTemplate, factory, pageModel) {
 	  var form = factory.createForm("form");
 	  var button = factory.createButton(form,"button");
 	}
 
-	function button__on_submit(requestCycle, disk, jdbcTemplate, button, userModel){  
+	function button__on_submit(requestCycle, disk, jdbcTemplate, factory pageModel  
 	}
 
 	/*
 	Page onBeforeRender
 	*/
-	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, userModel) {
+	function onBeforeRender(requestCycle, disk, jdbcTemplate, factory, pageModel) {
 	}
 
 **Markup HTML**
